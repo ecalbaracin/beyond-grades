@@ -1,0 +1,31 @@
+Selected Feature
+num__Application order
+num__Age at enrollment
+num__Curricular units 1st sem (credited)
+num__Curricular units 1st sem (evaluations)
+num__Curricular units 1st sem (approved)
+num__Curricular units 1st sem (grade)
+num__Curricular units 1st sem (without evaluations)
+num__Unemployment rate
+num__Academic Success Rate
+num__Unsuccessful Units
+cat__Application mode_1
+cat__Application mode_14
+cat__Application mode_15
+cat__Course_3
+cat__Course_8
+cat__Course_10
+cat__Course_11
+cat__Course_12
+cat__Course_15
+cat__Course_16
+cat__Previous qualification_1
+cat__Mother's qualification_13
+cat__Mother's qualification_19
+cat__Father's qualification_14
+cat__Father's qualification_28
+cat__Mother's occupation_1
+cat__Father's occupation_5
+cat__Father's occupation_7
+bin__Gender
+bin__Scholarship holder
